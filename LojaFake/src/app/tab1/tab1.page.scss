@@ -1,0 +1,57 @@
+ion-content {
+  --background: linear-gradient(135deg, #3ca3fd, #6ef8ff);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.perfil {
+  text-align: center;
+  color: rgb(255, 255, 255);
+}
+
+.foto {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  border: 4px solid rgb(255, 255, 255);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.card-info {
+  background: rgb(255, 255, 255);
+  width: 90%;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card-info p{
+color: rgb(107, 107, 107);
+}
+
+.btn {
+  margin-top: 15px;
+  --border-radius: 12px;
+  color: rgb(255, 255, 255);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "LojaFake",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

@@ -1,0 +1,204 @@
+/* Fundo da página */
+ion-content{
+
+  --background:
+  linear-gradient(
+    180deg,
+    #0f172a,
+    #1e293b,
+    #334155
+  );
+
+}
+
+
+/* Card principal */
+
+.produto-card{
+
+  width:90%;
+
+  max-width:370px;
+
+  margin:40px auto;
+
+  border-radius:30px;
+
+  background:white;
+
+  overflow:hidden;
+
+  box-shadow:
+  0 15px 40px rgba(0,0,0,.35);
+
+}
+
+
+/* Imagem */
+
+.produto-img{
+
+  height:250px;
+
+  width:100%;
+
+  object-fit:contain;
+
+  background:#f8fafc;
+
+  padding:25px;
+
+}
+
+
+/* Título */
+
+ion-card-title{
+
+  font-size:22px;
+
+  font-weight:700;
+
+  text-align:center;
+
+  color:#111827;
+
+  padding:10px;
+
+}
+
+
+/* Categoria */
+
+.categoria{
+
+  text-align:center;
+
+  color:#64748b;
+
+  font-size:15px;
+
+}
+
+
+/* Preço */
+
+.preco{
+
+  text-align:center;
+
+  font-size:34px;
+
+  font-weight:bold;
+
+  color:#16a34a;
+
+  margin-top:20px;
+}
+
+
+/* Botões */
+
+.botoes{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:15px;
+
+  margin-top:30px;
+
+}
+
+
+ion-button{
+
+  --background:#2563eb;
+
+  --background-hover:#1d4ed8;
+
+  --border-radius:18px;
+
+  height:50px;
+
+  font-weight:bold;
+
+}
+
+
+ion-button[disabled]{
+
+  --background:#64748b;
+
+  opacity:.5;
+}
+
+.carrinho{
+
+margin-top:40px;
+
+padding:20px;
+
+}
+
+
+.carrinho h2{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+justify-content:center;
+
+color:white;
+
+font-size:24px;
+
+}
+
+
+/* lista horizontal */
+
+.lista-carrinho{
+
+display:flex;
+
+gap:15px;
+
+overflow-x:auto;
+
+padding:10px;
+
+}
+
+
+/* mini cards */
+
+.mini-card{
+
+min-width:120px;
+
+max-width:120px;
+
+border-radius:20px;
+
+padding:10px;
+
+box-shadow:
+0 8px 20px rgba(0,0,0,.3);
+
+}
+
+
+/* imagem */
+
+.mini-card img{
+
+height:80px;
+
+object-fit:contain;
+
+}

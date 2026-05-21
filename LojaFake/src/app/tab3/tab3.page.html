@@ -1,0 +1,51 @@
+<ion-content>
+
+  <div class="topo">
+
+    <h1>Produtos</h1>
+
+    <ion-button
+      (click)="toggle()">
+
+      {{mostrar ?
+      'Ocultar Produtos'
+      :
+      'Mostrar Produtos'}}
+
+    </ion-button>
+
+  </div>
+
+
+
+  <div
+  *ngIf="mostrar">
+
+    <ion-card
+
+    class="produto-card"
+
+    *ngFor="let p of produtos">
+
+      <img
+      [src]="p.image">
+
+
+      <ion-card-title>
+
+        {{p.title}}
+
+      </ion-card-title>
+
+
+      <p class="preco">
+
+        R$ {{p.price}}
+
+      </p>
+
+    </ion-card>
+
+  </div>
+
+</ion-content>

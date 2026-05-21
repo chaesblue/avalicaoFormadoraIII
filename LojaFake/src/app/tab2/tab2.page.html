@@ -1,0 +1,92 @@
+<ion-content *ngIf="produtos.length">
+
+  <ion-card class="produto-card">
+
+    <img
+      class="produto-img"
+      [src]="produtos[indice].image">
+
+
+    <ion-card-header>
+
+      <ion-card-title>
+
+        {{produtos[indice].title}}
+
+      </ion-card-title>
+
+    </ion-card-header>
+
+
+    <ion-card-content>
+
+      <p class="categoria">
+
+        {{produtos[indice].category}}
+
+      </p>
+
+
+      <p class="preco">
+
+        R$ {{produtos[indice].price}}
+
+      </p>
+
+    </ion-card-content>
+
+  </ion-card>
+
+
+  <div class="botoes">
+
+    <ion-button
+      (click)="anterior()"
+      [disabled]="indice==0">
+
+      Anterior
+
+    </ion-button>
+
+
+
+    <ion-button
+      (click)="proximo()"
+      [disabled]="indice==
+      produtos.length-1">
+
+      Próximo
+
+    </ion-button>
+    <div class="carrinho">
+
+  <h2>
+
+   <ion-icon
+name="cart-outline">
+</ion-icon>
+
+    Carrinho
+
+  </h2>
+
+
+  <div class="lista-carrinho">
+
+    <ion-card
+
+    class="mini-card"
+
+    *ngFor="let item of carrinho">
+
+      <img
+      [src]="item.image">
+
+    </ion-card>
+
+  </div>
+
+</div>
+  </div>
+
+</ion-content>
